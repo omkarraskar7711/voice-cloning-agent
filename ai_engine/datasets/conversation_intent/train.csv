@@ -1,0 +1,594 @@
+text,intent,language
+i need human assistance,human_escalation,english
+i am busy now call later,callback,english
+that sounds interesting madam,interested,english
+i want to speak to a representative sir,human_escalation,english
+good day,greeting,english
+बोलिए really,greeting,hindi
+धन्यवाद नहीं चाहिए,not_interested,hindi
+already have one,not_interested,english
+good hai kya,product_question,hinglish
+repeat karo please,unknown,hinglish
+human chahiye mujhe ji,human_escalation,hinglish
+thodi der baad baat karte hain please,callback,hinglish
+can i talk to supervisor really,human_escalation,english
+i need human assistance madam,human_escalation,english
+mujhe chahiye yeh actually,interested,hinglish
+नहीं चाहिए,not_interested,hindi
+nahi abhi nahi sir,not_interested,hinglish
+बोलिए ji,greeting,hindi
+busy hoon right now madam,callback,hinglish
+any offers available ji,pricing_question,english
+मत फोन करो actually,not_interested,hindi
+volume kam hai,unknown,hindi
+don't want madam,not_interested,english
+call me next week,callback,english
+evening ko call karo madam,callback,hinglish
+नहीं मुझे ठीक है ji,not_interested,hindi
+details please really,product_question,english
+दाम क्या है actually,pricing_question,hindi
+कैसे काम करता है ji,product_question,hindi
+not now,not_interested,english
+driving right now call later actually,callback,english
+samajh nahi aaya please,unknown,hinglish
+samajh nahi aaya,unknown,hinglish
+अभी नहीं,not_interested,hindi
+यह कैसे help करेगा actually,product_question,hindi
+मुझे लगता है यह अच्छा है please,interested,hindi
+don't call me again please,not_interested,english
+गलत नंबर है,wrong_number,hindi
+mujhe nahi chahiye madam,not_interested,hinglish
+yes speaking madam,greeting,english
+कितना खर्च आएगा,pricing_question,hindi
+जी सुनिए,greeting,hindi
+i like this product please,interested,english
+how will this help me,product_question,english
+number remove karo madam,not_interested,hinglish
+कितने पैसे लगेंगे ji,pricing_question,hindi
+is it reliable madam,product_question,english
+warranty है क्या madam,product_question,hindi
+wrong number hai sir,wrong_number,hinglish
+remove my number please,not_interested,english
+yes hello madam,greeting,english
+connect me to a human,human_escalation,english
+what actually,unknown,english
+what's the pricing really,pricing_question,english
+call later karo sir,callback,hinglish
+warranty है क्या please,product_question,hindi
+huh,unknown,english
+cost बताओ madam,pricing_question,hindi
+price batao sir,pricing_question,english
+already have one actually,not_interested,english
+i want this please,interested,english
+abhi busy hoon,callback,hinglish
+waste of time,not_interested,english
+kal phone karna,callback,hinglish
+can i speak to a person really,human_escalation,english
+i want to speak to a representative,human_escalation,english
+volume low hai sir,unknown,english
+i can't hear you,unknown,english
+अभी नहीं madam,not_interested,hindi
+yes i want yeh product actually,interested,hinglish
+hi bolo please,greeting,hinglish
+यह काम का है,interested,hindi
+हाँ please,greeting,hindi
+what is this product ji,product_question,english
+मैं नहीं जानता आपको actually,wrong_number,hindi
+no thanks actually,not_interested,hinglish
+बोलिए,greeting,hindi
+कितना है please,pricing_question,hindi
+please call after some time madam,callback,english
+yes send details,interested,hinglish
+what bola madam,unknown,hinglish
+can you call back really,callback,english
+count me in actually,interested,english
+supervisor से connect करो,human_escalation,hindi
+hello kaun hai,greeting,hinglish
+kitne mein milega,pricing_question,hinglish
+हेलो,greeting,hindi
+rate क्या है ji,pricing_question,hindi
+sorry what did you say,unknown,english
+kitna hai madam,pricing_question,english
+फायदे क्या हैं,product_question,hindi
+unclear,unknown,english
+what bola actually,unknown,hinglish
+what makes it special please,product_question,english
+this is {name} ji,greeting,english
+this is {name},greeting,english
+how did you get my number sir,wrong_number,english
+मेरा नंबर हटा दो,not_interested,hindi
+please call after some time please,callback,english
+कौन है sir,greeting,hindi
+कल फोन करना sir,callback,hindi
+let me talk to someone else ji,human_escalation,english
+kitna cost hai sir,pricing_question,hinglish
+शुभ संध्या madam,greeting,hindi
+कौन है really,greeting,hindi
+i don't need this sir,not_interested,english
+kitne mein milega madam,pricing_question,hinglish
+कल फोन करना,callback,hindi
+that sounds interesting,interested,english
+किसी insaan से बात करो,human_escalation,hindi
+क्या कह रहे हो really,unknown,hindi
+sunai nahi diya really,unknown,hinglish
+evening ko call karo,callback,hinglish
+can we talk later,callback,english
+इसके बारे में बताओ actually,product_question,hindi
+kya,unknown,hinglish
+हाँ मुझे चाहिए,interested,hindi
+call me in evening,callback,english
+don't call karo,not_interested,hinglish
+जरूरत नहीं है,not_interested,hindi
+benefits kya hain,product_question,hinglish
+how much does it cost please,pricing_question,english
+good morning,greeting,english
+हाँ बोलो,greeting,hindi
+what bola,unknown,hinglish
+pardon,unknown,english
+this is not the right person sir,wrong_number,english
+perfect hai really,interested,hinglish
+busy right now ji,callback,english
+perfect hai,interested,hinglish
+hello kaun hai ji,greeting,hinglish
+फायदे क्या हैं sir,product_question,hindi
+क्या please,unknown,hindi
+volume low hai,unknown,english
+how much is it really,pricing_question,english
+how did you get my number please,wrong_number,english
+hi bolo,greeting,hinglish
+good afternoon ji,greeting,english
+is there a real person sir,human_escalation,english
+कैसे मिलेगा यह sir,interested,hindi
+not for me please,not_interested,hinglish
+yes please send me details ji,interested,english
+i don't understand,unknown,english
+human से connect करो,human_escalation,hindi
+yes speaking sir,greeting,english
+kitna paisa lagega,pricing_question,hinglish
+can i speak to a person,human_escalation,english
+नहीं मेरे पास है ji,not_interested,hindi
+not interested hoon ji,not_interested,hinglish
+hello ji,greeting,hinglish
+अच्छा है क्या madam,product_question,hindi
+not required hai ji,not_interested,hinglish
+price kya hai,pricing_question,hinglish
+good hai yeh,interested,hinglish
+what are you saying sir,unknown,english
+खर्चा कितना है really,pricing_question,hindi
+who are you looking for sir,wrong_number,english
+what are you saying really,unknown,english
+किसी और से बात करनी है madam,human_escalation,hindi
+meeting mein hoon call later actually,callback,hinglish
+no thank you madam,not_interested,english
+batao iske baare mein,product_question,hinglish
+real person se baat karni hai,human_escalation,hinglish
+मैंने call नहीं मांगा,wrong_number,hindi
+good morning please,greeting,english
+गलत आदमी है मैं,wrong_number,hindi
+yes enroll me really,interested,english
+what's the total cost,pricing_question,english
+yes hello,greeting,hinglish
+please call after some time,callback,english
+what makes it special really,product_question,english
+explain karo please,product_question,hinglish
+not for me actually,not_interested,english
+hello actually,greeting,english
+मेरा नंबर किसने दिया,wrong_number,hindi
+how much does it cost actually,pricing_question,english
+yes mujhe interest hai,interested,hinglish
+yes i want yeh product,interested,hinglish
+detail में बताओ ji,product_question,hindi
+can you tell me the price,pricing_question,english
+can you repeat madam,unknown,english
+kharcha kitna hoga,pricing_question,hinglish
+how will this help me really,product_question,english
+please stop calling,not_interested,english
+price batao madam,pricing_question,english
+call me tomorrow,callback,english
+फिलहाल नहीं,not_interested,hindi
+is it expensive,pricing_question,english
+जी सुनिए madam,greeting,hindi
+how can i get this really,interested,english
+wrong hai yeh really,wrong_number,hinglish
+main kharidna chahta hoon,interested,hinglish
+kal phone karna madam,callback,hinglish
+call me later,callback,english
+kisne diya mera number ji,wrong_number,hinglish
+tell me the cost madam,pricing_question,english
+agent से बात कराओ ji,human_escalation,hindi
+this could work for me,interested,english
+meeting में हूँ बाद में call करो really,callback,hindi
+can you call back,callback,english
+i don't know you,wrong_number,english
+हाँ बोलो please,greeting,hindi
+cost batao,pricing_question,hinglish
+human support please please,human_escalation,english
+rate क्या है,pricing_question,hindi
+not free abhi,callback,hinglish
+driving कर रहा हूँ बाद में बोलता हूँ actually,callback,hindi
+haan batao details,interested,hinglish
+how will this help me ji,product_question,english
+repeat करो ji,unknown,hindi
+not interested,not_interested,english
+not interested hoon,not_interested,hinglish
+details please ji,product_question,english
+जी नमस्कार,greeting,hindi
+yes mujhe interest hai madam,interested,hinglish
+features क्या हैं madam,product_question,hindi
+yeh kya hai really,product_question,hinglish
+can we talk later ji,callback,english
+transfer to agent really,human_escalation,english
+features क्या हैं,product_question,hindi
+what,unknown,english
+अभी free नहीं हूँ,callback,hindi
+supervisor se connect karo please really,human_escalation,hinglish
+no thanks please,not_interested,english
+i didn't ask for this call ji,wrong_number,english
+wrong number hai,wrong_number,hinglish
+yes namaste,greeting,hinglish
+unclear really,unknown,english
+हाँ भेज दीजिए details actually,interested,hindi
+meeting mein hoon call later sir,callback,hinglish
+galat aadmi ko call kiya actually,wrong_number,hinglish
+धन्यवाद नहीं चाहिए please,not_interested,hindi
+perfect i'll take it sir,interested,english
+सुप्रभात sir,greeting,hindi
+व्यर्थ है,not_interested,hindi
+that's exactly what i need actually,interested,english
+hi how are you,greeting,english
+i am not interested who gave you my number,wrong_number,english
+सुप्रभात please,greeting,hindi
+abhi busy hoon madam,callback,hinglish
+you got the wrong number sir,wrong_number,english
+अगले हफ्ते फोन करो ji,callback,hindi
+बाद में फोन करो really,callback,hindi
+maybe later sir,not_interested,english
+this could work for me ji,interested,english
+hello ji please,greeting,hinglish
+यह अच्छा है please,interested,hindi
+यह अच्छा है ji,interested,hindi
+yes speaking,greeting,english
+meeting mein hoon call later,callback,hinglish
+यह काम का है please,interested,hindi
+can you explain sir,product_question,english
+kitna paisa lagega please,pricing_question,hinglish
+nahi chahiye bilkul,not_interested,hinglish
+i like this product,interested,english
+kitna hai,pricing_question,english
+nahi ji,not_interested,hinglish
+count me in sir,interested,english
+कैसे मिलेगा यह,interested,hindi
+good morning ji,greeting,english
+human chahiye mujhe,human_escalation,hinglish
+already hai mere paas really,not_interested,hinglish
+हाँ मैं बोल रहा हूँ,greeting,hindi
+what's included please,product_question,english
+बाद में देखेंगे,not_interested,hindi
+2 घंटे बाद फोन करना really,callback,hindi
+i would like to buy madam,interested,english
+i don't want this really,not_interested,english
+mujhe lena hai,interested,hinglish
+not required hai madam,not_interested,hinglish
+not for me sir,not_interested,hinglish
+that's exactly what i need ji,interested,english
+i didn't get that please,unknown,english
+समझ नहीं आया actually,unknown,hindi
+tell me about this really,product_question,english
+good day sir,greeting,english
+कितने पैसे लगेंगे,pricing_question,hindi
+sounds good really,interested,english
+busy right now actually,callback,english
+हाँ बोलो ji,greeting,hindi
+रुचि नहीं है actually,not_interested,hindi
+बिल्कुल नहीं,not_interested,hindi
+discount hai kya really,pricing_question,hinglish
+yes hello please,greeting,english
+आपने गलत व्यक्ति को call किया,wrong_number,hindi
+not available now really,callback,english
+driving right now call later please,callback,english
+हेलो really,greeting,hindi
+call me tomorrow really,callback,english
+i don't know you madam,wrong_number,hinglish
+wrong number,wrong_number,english
+don't want really,not_interested,english
+बाद में बात करते हैं,callback,hindi
+what's included really,product_question,english
+can you tell me the price ji,pricing_question,english
+देखेंगे बाद में,not_interested,hindi
+hi there ji,greeting,english
+clearly bolo really,unknown,hinglish
+is it reliable ji,product_question,english
+hello ji really,greeting,hinglish
+जी नमस्कार sir,greeting,hindi
+मुझे आपके manager से बात करनी है,human_escalation,hindi
+रुचि नहीं है please,not_interested,hindi
+waste hai time ka,not_interested,hinglish
+meeting में हूँ बाद में call करो,callback,hindi
+any offers available actually,pricing_question,english
+perfect है,interested,hindi
+this is not helping connect me to someone ji,human_escalation,english
+सस्ता है या महंगा really,pricing_question,hindi
+interested hoon main,interested,hinglish
+how much is it,pricing_question,english
+यह क्या है really,product_question,hindi
+what are the charges sir,pricing_question,english
+call back karo please please,callback,hinglish
+खर्चा कितना है please,pricing_question,hindi
+agent से बात कराओ,human_escalation,hindi
+मैं खरीदना चाहता हूँ,interested,hindi
+is this good sir,product_question,english
+समझ नहीं आया,unknown,hindi
+यह अच्छा है,interested,hindi
+remove my number,not_interested,english
+cost batao actually,pricing_question,hinglish
+यह सही नंबर नहीं है,wrong_number,hindi
+हाँ मैं बोल रहा हूँ actually,greeting,hindi
+i would like to know more madam,interested,english
+what's the pricing,pricing_question,english
+busy hoon right now sir,callback,hinglish
+yes i am interested,interested,english
+tell me more about this,interested,english
+not required hai,not_interested,hinglish
+yes namaste actually,greeting,hinglish
+2 ghante baad call karo please,callback,hinglish
+haan who is this madam,greeting,hinglish
+क्या actually,unknown,hindi
+i don't know you actually,wrong_number,hinglish
+can you repeat,unknown,english
+कितना खर्च आएगा ji,pricing_question,hindi
+कितने पैसे लगेंगे sir,pricing_question,hindi
+good morning ji please,greeting,hinglish
+good evening,greeting,english
+repeat करो madam,unknown,hindi
+greetings madam,greeting,english
+greetings,greeting,english
+nahi abhi nahi,not_interested,hinglish
+और बताइए इसके बारे में please,interested,hindi
+i don't know you please,wrong_number,english
+discount hai kya,pricing_question,hinglish
+wrong person actually,wrong_number,english
+speak clearly actually,unknown,english
+मैं खरीदना चाहता हूँ ji,interested,hindi
+what are the features,product_question,english
+can you explain,product_question,english
+मैं खरीदना चाहता हूँ really,interested,hindi
+what exactly is this actually,product_question,english
+i want to speak to a representative actually,human_escalation,english
+any warranty,product_question,english
+no i am fine ji,not_interested,english
+call back in 10 minutes really,callback,english
+already hai mere paas,not_interested,hinglish
+सस्ता है या महंगा actually,pricing_question,hindi
+hey there ji,greeting,english
+hi,greeting,english
+call back karo please ji,callback,hinglish
+no i am fine,not_interested,english
+connect me to a human madam,human_escalation,english
+abhi busy hoon really,callback,hinglish
+wrong number sir,wrong_number,english
+mujhe lena hai really,interested,hinglish
+yeh right person nahi hai,wrong_number,hinglish
+2 घंटे बाद फोन करना,callback,hindi
+busy right now,callback,english
+mujhe nahi chahiye,not_interested,hinglish
+what are you saying,unknown,english
+good afternoon please,greeting,english
+remove my number sir,not_interested,english
+yes hello,greeting,english
+call me later sir,callback,english
+mujhe lena hai actually,interested,hinglish
+is this good actually,product_question,english
+galat aadmi ko call kiya,wrong_number,hinglish
+kya ji,unknown,hinglish
+agent se baat karao,human_escalation,hinglish
+don't call karo sir,not_interested,hinglish
+agent se baat karao ji,human_escalation,hinglish
+sounds good hai madam,interested,hinglish
+not now actually,not_interested,english
+good morning ji,greeting,hinglish
+not free abhi sir,callback,hinglish
+supervisor से connect करो sir,human_escalation,hindi
+how much hai madam,pricing_question,hinglish
+रुचि नहीं है,not_interested,hindi
+perfect है please,interested,hindi
+i can't hear you please,unknown,english
+affordable hai kya,pricing_question,hinglish
+i want to sign up sir,interested,english
+कौन है,greeting,hindi
+affordable hai madam,pricing_question,english
+सस्ता है या महंगा,pricing_question,hindi
+waste of time actually,not_interested,english
+सुप्रभात,greeting,hindi
+kharcha kitna hoga really,pricing_question,hinglish
+कब मिल जाएगा,interested,hindi
+no way,not_interested,english
+features kya hain please,product_question,hinglish
+kitna cost hai actually,pricing_question,hinglish
+not now really,not_interested,english
+haan who is this sir,greeting,hinglish
+i think you have the wrong number,wrong_number,english
+yes please send me details,interested,english
+i am interested in buying please,interested,english
+supervisor से connect करो madam,human_escalation,hindi
+मुझे नहीं चाहिए madam,not_interested,hindi
+maybe later,not_interested,english
+hello,greeting,english
+clearly bolo,unknown,hinglish
+driving कर रहा हूँ बाद में बोलता हूँ,callback,hindi
+i didn't ask for this call,wrong_number,english
+call back in 10 minutes,callback,english
+cost बताओ,pricing_question,hindi
+i am interested in buying ji,interested,english
+not for me,not_interested,english
+i want to talk to your manager ji,human_escalation,english
+tell me more about this please,interested,english
+not interested madam,not_interested,english
+tell me more about features please,product_question,english
+supervisor se connect karo please,human_escalation,hinglish
+what are the charges madam,pricing_question,english
+i am not buying madam,not_interested,english
+देखेंगे बाद में actually,not_interested,hindi
+what exactly is this,product_question,english
+i would like to buy ji,interested,english
+किसी insaan से बात करो please,human_escalation,hindi
+how much hai,pricing_question,hinglish
+yeh right person nahi hai madam,wrong_number,hinglish
+समझाओ इसे ji,product_question,hindi
+call me in evening ji,callback,english
+please stop calling please,not_interested,english
+what makes it special,product_question,english
+नहीं मेरे पास है sir,not_interested,hindi
+अगले हफ्ते फोन करो,callback,hindi
+नहीं मुझे ठीक है actually,not_interested,hindi
+affordable hai,pricing_question,english
+नमस्ते,greeting,hindi
+not for me,not_interested,hinglish
+not free now call back ji,callback,english
+affordable hai kya actually,pricing_question,hinglish
+not looking for this,not_interested,english
+मुझे लगता है यह अच्छा है,interested,hindi
+sunai nahi diya please,unknown,hinglish
+agent se baat karao madam,human_escalation,hinglish
+sounds good actually,interested,english
+कौन बोल रहा है actually,greeting,hindi
+yeh kya hai madam,product_question,hinglish
+price batao,pricing_question,english
+hi boliye please,greeting,hinglish
+call back karo please,callback,hinglish
+what exactly is this please,product_question,english
+मैं नहीं जानता आपको please,wrong_number,hindi
+मुझे क्या मिलेगा please,product_question,hindi
+कितना है,pricing_question,hindi
+हाँ भेज दीजिए details,interested,hindi
+जरूरत नहीं है please,not_interested,hindi
+what are the benefits sir,product_question,english
+कौन बोल रहा है,greeting,hindi
+फिर से बोलो please,unknown,hindi
+when can i get it,interested,english
+i am interested in buying,interested,english
+can i talk to supervisor ji,human_escalation,english
+wrong person,wrong_number,english
+मुझे लेना है,interested,hindi
+can you explain ji,product_question,english
+हेलो sir,greeting,hindi
+number remove karo,not_interested,hinglish
+busy hoon right now,callback,hinglish
+repeat karo really,unknown,hinglish
+दाम क्या है,pricing_question,hindi
+no thanks,not_interested,hinglish
+nahi chahiye bilkul please,not_interested,hinglish
+i don't understand sir,unknown,english
+yes let's proceed madam,interested,english
+cost kya hai,pricing_question,english
+not free now call back,callback,english
+tell me about this actually,product_question,english
+yes let's proceed,interested,english
+अभी busy हूँ,callback,hindi
+don't want,not_interested,english
+फिलहाल नहीं madam,not_interested,hindi
+hello who is this,greeting,english
+मुझे यह चाहिए sir,interested,hindi
+गलत आदमी है मैं madam,wrong_number,hindi
+बिल्कुल नहीं really,not_interested,hindi
+in a meeting call later really,callback,english
+i didn't get that,unknown,english
+good evening madam,greeting,english
+शाम को call करो actually,callback,hindi
+शाम को call करो sir,callback,hindi
+नहीं मेरे पास है,not_interested,hindi
+nahi chahiye bilkul ji,not_interested,hinglish
+who's calling,greeting,english
+yeh kya hai,product_question,hinglish
+हाँ मुझे चाहिए actually,interested,hindi
+price kya hai really,pricing_question,hinglish
+hello yes sir,greeting,english
+कैसे मिलेगा यह ji,interested,hindi
+no thank you please,not_interested,english
+मत फोन करो madam,not_interested,hindi
+real person se baat karni hai actually,human_escalation,hinglish
+मैं busy हूँ अभी actually,callback,hindi
+कोई person है क्या,human_escalation,hindi
+no way ji,not_interested,english
+is there any discount,pricing_question,english
+मुझे आपके manager से बात करनी है really,human_escalation,hindi
+this is not the right person madam,wrong_number,english
+yes enroll me,interested,english
+मुझे नहीं चाहिए,not_interested,hindi
+discount है क्या madam,pricing_question,hindi
+hi there madam,greeting,english
+yes i want to purchase,interested,english
+no thanks madam,not_interested,hinglish
+i don't need this madam,not_interested,english
+what do i get madam,product_question,english
+फिर से बोलो,unknown,hindi
+हाँ interest है,interested,hindi
+tell me more about this ji,interested,english
+kitna cost hai,pricing_question,hinglish
+हाँ भेज दीजिए details ji,interested,hindi
+मेरा नंबर हटा दो ji,not_interested,hindi
+explain karo please sir,product_question,hinglish
+मुझे क्या मिलेगा,product_question,hindi
+detail में बताओ sir,product_question,hindi
+any warranty sir,product_question,english
+tell me more about features,product_question,english
+discount है क्या,pricing_question,hindi
+kya madam,unknown,hinglish
+hi how are you sir,greeting,english
+क्या कह रहे हो please,unknown,hindi
+perfect i'll take it please,interested,english
+batao iske baare mein ji,product_question,hinglish
+मुझे यह चाहिए actually,interested,hindi
+hi there,greeting,english
+खर्चा कितना है,pricing_question,hindi
+नमस्ते madam,greeting,hindi
+clearly बोलो actually,unknown,hindi
+दाम क्या है madam,pricing_question,hindi
+any warranty really,product_question,english
+can you tell me the price madam,pricing_question,english
+नहीं चाहिए actually,not_interested,hindi
+batao iske baare mein madam,product_question,hinglish
+haan proceed karo,interested,hinglish
+who's calling actually,greeting,english
+transfer to agent,human_escalation,english
+thodi der baad baat karte hain,callback,hinglish
+i am busy now call later madam,callback,english
+not interested ji,not_interested,english
+hello yes,greeting,english
+फिर से बोलो actually,unknown,hindi
+call me after 2 hours really,callback,english
+how much is it please,pricing_question,english
+सुनाई नहीं दे रहा,unknown,hindi
+i think you have the wrong number ji,wrong_number,english
+benefits kya hain madam,product_question,hinglish
+यह काम का है really,interested,hindi
+who are you looking for,wrong_number,english
+i am not interested who gave you my number ji,wrong_number,english
+price क्या है,pricing_question,hindi
+clearly बोलो,unknown,hindi
+real person se baat karni hai ji,human_escalation,hinglish
+सुनाई नहीं दे रहा madam,unknown,hindi
+अच्छा लग रहा है sir,interested,hindi
+इसके बारे में बताओ,product_question,hindi
+i want to sign up,interested,english
+what's included,product_question,english
+यह क्या है sir,product_question,hindi
+pardon madam,unknown,english
+i would like to know more,interested,english
+haan proceed karo please,interested,hinglish
+how did you get my number,wrong_number,english
+yes hello madam,greeting,hinglish
+meeting में हूँ बाद में call करो sir,callback,hindi
+बाद में बात करते हैं actually,callback,hindi
+i want this,interested,english
+जी बोलिए please,greeting,hindi
+when can i get it please,interested,english
+थोड़ी देर बाद call करो sir,callback,hindi
+say that again sir,unknown,english
+mujhe chahiye yeh really,interested,hinglish
+wrong number please,wrong_number,english
+let me talk to someone else,human_escalation,english
+good afternoon,greeting,english
+human से connect करो sir,human_escalation,hindi
+yeah hi actually,greeting,english
+2 ghante baad call karo,callback,hinglish
+i don't need this,not_interested,english

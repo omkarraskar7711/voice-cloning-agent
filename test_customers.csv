@@ -1,0 +1,6 @@
+customer_id,name,phone,language,product,status,call_count,last_call_date,next_call_date,response,sentiment,notes
+C001,Customer 1,+919876543201,english,health_insurance,interested,1,2026-12-05 01:11:06,,wants_details,positive,Asked about pricing
+C002,Customer 2,+919876543202,hindi,health_insurance,pending,0,,,,,
+C003,Customer 3,+919876543203,english,health_insurance,pending,0,,,,,
+C004,Customer 4,+919876543204,hindi,health_insurance,pending,0,,,,,
+C005,Customer 5,+919876543205,english,health_insurance,pending,0,,,,,

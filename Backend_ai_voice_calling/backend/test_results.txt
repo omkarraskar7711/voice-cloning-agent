@@ -1,0 +1,65 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-8.3.4, pluggy-1.7.0 -- C:\Users\Prathamesh Kumbhare\OneDrive\Desktop\Backend_ai_voice_calling\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Prathamesh Kumbhare\OneDrive\Desktop\Backend_ai_voice_calling\backend
+configfile: pytest.ini
+plugins: anyio-4.16.0, asyncio-0.24.0, cov-6.0.0
+asyncio: mode=Mode.AUTO, default_loop_scope=function
+collecting ... collected 47 items
+
+tests/test_callbacks.py::TestCreateCallback::test_create_success PASSED  [  2%]
+tests/test_callbacks.py::TestCreateCallback::test_past_date_rejected PASSED [  4%]
+tests/test_callbacks.py::TestListCallbacks::test_list_all PASSED         [  6%]
+tests/test_callbacks.py::TestListCallbacks::test_filter_by_customer PASSED [  8%]
+tests/test_callbacks.py::TestUpdateCallback::test_mark_completed PASSED  [ 10%]
+tests/test_callbacks.py::TestDeleteCallback::test_delete PASSED          [ 12%]
+tests/test_calls.py::TestCallQueue::test_enqueue_calls PASSED            [ 14%]
+tests/test_calls.py::TestCallQueue::test_enqueue_inactive_campaign_fails PASSED [ 17%]
+tests/test_calls.py::TestCallLogs::test_list_calls PASSED                [ 19%]
+tests/test_calls.py::TestCallLogs::test_get_call_by_id PASSED            [ 21%]
+tests/test_calls.py::TestCallLogs::test_get_nonexistent_call PASSED      [ 23%]
+tests/test_calls.py::TestInitiateCall::test_mock_call_completes PASSED   [ 25%]
+tests/test_calls.py::TestInitiateCall::test_call_without_consent_blocked PASSED [ 27%]
+tests/test_calls.py::TestAIResult::test_ai_result_applied PASSED         [ 29%]
+tests/test_calls.py::TestAnalytics::test_analytics_returns_data PASSED   [ 31%]
+tests/test_calls.py::TestAnalytics::test_analytics_filtered_by_campaign PASSED [ 34%]
+tests/test_campaigns.py::TestCreateCampaign::test_create_success PASSED  [ 36%]
+tests/test_campaigns.py::TestCreateCampaign::test_empty_name_rejected PASSED [ 38%]
+tests/test_campaigns.py::TestListCampaigns::test_list_all PASSED         [ 40%]
+tests/test_campaigns.py::TestListCampaigns::test_filter_by_status PASSED [ 42%]
+tests/test_campaigns.py::TestStartStopCampaign::test_start_draft_campaign PASSED [ 44%]
+tests/test_campaigns.py::TestStartStopCampaign::test_stop_active_campaign PASSED [ 46%]
+tests/test_campaigns.py::TestStartStopCampaign::test_start_already_active_fails PASSED [ 48%]
+tests/test_campaigns.py::TestStartStopCampaign::test_start_nonexistent_campaign PASSED [ 51%]
+tests/test_campaigns.py::TestUpdateDeleteCampaign::test_update_name PASSED [ 53%]
+tests/test_campaigns.py::TestUpdateDeleteCampaign::test_delete PASSED    [ 55%]
+tests/test_customers.py::TestCreateCustomer::test_create_success PASSED  [ 57%]
+tests/test_customers.py::TestCreateCustomer::test_duplicate_phone_rejected PASSED [ 59%]
+tests/test_customers.py::TestCreateCustomer::test_invalid_phone_rejected PASSED [ 61%]
+tests/test_customers.py::TestCreateCustomer::test_empty_name_rejected PASSED [ 63%]
+tests/test_customers.py::TestGetCustomer::test_get_existing PASSED       [ 65%]
+tests/test_customers.py::TestGetCustomer::test_get_nonexistent PASSED    [ 68%]
+tests/test_customers.py::TestListCustomers::test_list_returns_all PASSED [ 70%]
+tests/test_customers.py::TestListCustomers::test_search_by_name PASSED   [ 72%]
+tests/test_customers.py::TestUpdateCustomer::test_update_name PASSED     [ 74%]
+tests/test_customers.py::TestUpdateCustomer::test_update_nonexistent PASSED [ 76%]
+tests/test_customers.py::TestDeleteCustomer::test_delete_existing PASSED [ 78%]
+tests/test_customers.py::TestDeleteCustomer::test_delete_nonexistent PASSED [ 80%]
+tests/test_customers.py::TestCSVUpload::test_valid_csv_upload PASSED     [ 82%]
+tests/test_customers.py::TestCSVUpload::test_csv_skips_duplicates PASSED [ 85%]
+tests/test_customers.py::TestCSVUpload::test_csv_reports_invalid_rows PASSED [ 87%]
+tests/test_customers.py::TestCSVUpload::test_missing_required_column PASSED [ 89%]
+tests/test_health.py::test_health PASSED                                 [ 91%]
+tests/test_queue_runner.py::TestRunEndpoint::test_run_queues_and_starts PASSED [ 93%]
+tests/test_queue_runner.py::TestRunEndpoint::test_run_on_inactive_campaign_fails PASSED [ 95%]
+tests/test_queue_runner.py::TestRunEndpoint::test_calls_complete_after_run PASSED [ 97%]
+tests/test_queue_runner.py::TestRetryEndpoint::test_retry_requeues_failed_calls PASSED [100%]
+
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\starlette\testclient.py:40
+  C:\Users\Prathamesh Kumbhare\OneDrive\Desktop\Backend_ai_voice_calling\.venv\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 47 passed, 1 warning in 0.83s ========================
+

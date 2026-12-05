@@ -1,0 +1,95 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-8.3.4, pluggy-1.7.0 -- C:\Users\Prathamesh Kumbhare\OneDrive\Desktop\Backend_ai_voice_calling\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: c:\Users\Prathamesh Kumbhare\OneDrive\Desktop\Backend_ai_voice_calling\backend
+configfile: pytest.ini
+plugins: anyio-4.16.0, asyncio-0.24.0, cov-6.0.0
+asyncio: mode=Mode.AUTO, default_loop_scope=function
+collecting ... collected 47 items
+
+backend\tests\test_callbacks.py::TestCreateCallback::test_create_success PASSED [  2%]
+backend\tests\test_callbacks.py::TestCreateCallback::test_past_date_rejected PASSED [  4%]
+backend\tests\test_callbacks.py::TestListCallbacks::test_list_all PASSED [  6%]
+backend\tests\test_callbacks.py::TestListCallbacks::test_filter_by_customer PASSED [  8%]
+backend\tests\test_callbacks.py::TestUpdateCallback::test_mark_completed PASSED [ 10%]
+backend\tests\test_callbacks.py::TestDeleteCallback::test_delete PASSED  [ 12%]
+backend\tests\test_calls.py::TestCallQueue::test_enqueue_calls PASSED    [ 14%]
+backend\tests\test_calls.py::TestCallQueue::test_enqueue_inactive_campaign_fails PASSED [ 17%]
+backend\tests\test_calls.py::TestCallLogs::test_list_calls PASSED        [ 19%]
+backend\tests\test_calls.py::TestCallLogs::test_get_call_by_id PASSED    [ 21%]
+backend\tests\test_calls.py::TestCallLogs::test_get_nonexistent_call PASSED [ 23%]
+backend\tests\test_calls.py::TestInitiateCall::test_mock_call_completes PASSED [ 25%]
+backend\tests\test_calls.py::TestInitiateCall::test_call_without_consent_blocked PASSED [ 27%]
+backend\tests\test_calls.py::TestAIResult::test_ai_result_applied PASSED [ 29%]
+backend\tests\test_calls.py::TestAnalytics::test_analytics_returns_data PASSED [ 31%]
+backend\tests\test_calls.py::TestAnalytics::test_analytics_filtered_by_campaign PASSED [ 34%]
+backend\tests\test_campaigns.py::TestCreateCampaign::test_create_success PASSED [ 36%]
+backend\tests\test_campaigns.py::TestCreateCampaign::test_empty_name_rejected PASSED [ 38%]
+backend\tests\test_campaigns.py::TestListCampaigns::test_list_all PASSED [ 40%]
+backend\tests\test_campaigns.py::TestListCampaigns::test_filter_by_status PASSED [ 42%]
+backend\tests\test_campaigns.py::TestStartStopCampaign::test_start_draft_campaign PASSED [ 44%]
+backend\tests\test_campaigns.py::TestStartStopCampaign::test_stop_active_campaign PASSED [ 46%]
+backend\tests\test_campaigns.py::TestStartStopCampaign::test_start_already_active_fails PASSED [ 48%]
+backend\tests\test_campaigns.py::TestStartStopCampaign::test_start_nonexistent_campaign PASSED [ 51%]
+backend\tests\test_campaigns.py::TestUpdateDeleteCampaign::test_update_name PASSED [ 53%]
+backend\tests\test_campaigns.py::TestUpdateDeleteCampaign::test_delete PASSED [ 55%]
+backend\tests\test_customers.py::TestCreateCustomer::test_create_success PASSED [ 57%]
+backend\tests\test_customers.py::TestCreateCustomer::test_duplicate_phone_rejected PASSED [ 59%]
+backend\tests\test_customers.py::TestCreateCustomer::test_invalid_phone_rejected PASSED [ 61%]
+backend\tests\test_customers.py::TestCreateCustomer::test_empty_name_rejected PASSED [ 63%]
+backend\tests\test_customers.py::TestGetCustomer::test_get_existing PASSED [ 65%]
+backend\tests\test_customers.py::TestGetCustomer::test_get_nonexistent PASSED [ 68%]
+backend\tests\test_customers.py::TestListCustomers::test_list_returns_all PASSED [ 70%]
+backend\tests\test_customers.py::TestListCustomers::test_search_by_name PASSED [ 72%]
+backend\tests\test_customers.py::TestUpdateCustomer::test_update_name PASSED [ 74%]
+backend\tests\test_customers.py::TestUpdateCustomer::test_update_nonexistent PASSED [ 76%]
+backend\tests\test_customers.py::TestDeleteCustomer::test_delete_existing PASSED [ 78%]
+backend\tests\test_customers.py::TestDeleteCustomer::test_delete_nonexistent PASSED [ 80%]
+backend\tests\test_customers.py::TestCSVUpload::test_valid_csv_upload PASSED [ 82%]
+backend\tests\test_customers.py::TestCSVUpload::test_csv_skips_duplicates PASSED [ 85%]
+backend\tests\test_customers.py::TestCSVUpload::test_csv_reports_invalid_rows PASSED [ 87%]
+backend\tests\test_customers.py::TestCSVUpload::test_missing_required_column PASSED [ 89%]
+backend\tests\test_health.py::test_health PASSED                         [ 91%]
+backend\tests\test_queue_runner.py::TestRunEndpoint::test_run_queues_and_starts PASSED [ 93%]
+backend\tests\test_queue_runner.py::TestRunEndpoint::test_run_on_inactive_campaign_fails PASSED [ 95%]
+backend\tests\test_queue_runner.py::TestRunEndpoint::test_calls_complete_after_run FAILED [ 97%]
+backend\tests\test_queue_runner.py::TestRetryEndpoint::test_retry_requeues_failed_calls PASSED [100%]
+
+================================== FAILURES ===================================
+________________ TestRunEndpoint.test_calls_complete_after_run ________________
+backend\tests\test_queue_runner.py:54: in test_calls_complete_after_run
+    assert "queued" not in statuses or "completed" in statuses
+E   AssertionError: assert ('queued' not in {'queued'} or 'completed' in {'queued'})
+---------------------------- Captured stderr setup ----------------------------
+2026-12-04 23:56:44,306 | INFO | main | Starting up – initialising database...
+2026-12-04 23:56:44,307 | INFO | main | Database ready. Server is live.
+2026-12-04 23:56:44,310 | INFO | httpx | HTTP Request: POST http://testserver/customers "HTTP/1.1 201 Created"
+2026-12-04 23:56:44,313 | INFO | httpx | HTTP Request: POST http://testserver/campaigns "HTTP/1.1 201 Created"
+2026-12-04 23:56:44,315 | INFO | httpx | HTTP Request: POST http://testserver/campaigns/1/start "HTTP/1.1 200 OK"
+----------------------------- Captured log setup ------------------------------
+INFO     main:main.py:35 Starting up – initialising database...
+INFO     main:main.py:37 Database ready. Server is live.
+INFO     httpx:_client.py:1025 HTTP Request: POST http://testserver/customers "HTTP/1.1 201 Created"
+INFO     httpx:_client.py:1025 HTTP Request: POST http://testserver/campaigns "HTTP/1.1 201 Created"
+INFO     httpx:_client.py:1025 HTTP Request: POST http://testserver/campaigns/1/start "HTTP/1.1 200 OK"
+---------------------------- Captured stderr call -----------------------------
+2026-12-04 23:56:44,320 | WARNING | services.queue_runner | Queue runner: campaign 1 not found.
+2026-12-04 23:56:44,321 | INFO | httpx | HTTP Request: POST http://testserver/campaigns/1/run "HTTP/1.1 200 OK"
+2026-12-04 23:56:44,830 | INFO | httpx | HTTP Request: GET http://testserver/calls?campaign_id=1 "HTTP/1.1 200 OK"
+------------------------------ Captured log call ------------------------------
+WARNING  services.queue_runner:queue_runner.py:39 Queue runner: campaign 1 not found.
+INFO     httpx:_client.py:1025 HTTP Request: POST http://testserver/campaigns/1/run "HTTP/1.1 200 OK"
+INFO     httpx:_client.py:1025 HTTP Request: GET http://testserver/calls?campaign_id=1 "HTTP/1.1 200 OK"
+-------------------------- Captured stderr teardown ---------------------------
+2026-12-04 23:56:45,116 | INFO | main | Shutting down.
+---------------------------- Captured log teardown ----------------------------
+INFO     main:main.py:39 Shutting down.
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:40
+  C:\Users\Prathamesh Kumbhare\OneDrive\Desktop\Backend_ai_voice_calling\.venv\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED backend\tests\test_queue_runner.py::TestRunEndpoint::test_calls_complete_after_run
+=================== 1 failed, 46 passed, 1 warning in 1.70s ===================

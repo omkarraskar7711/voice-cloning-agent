@@ -1,0 +1,50 @@
+======================================================================
+CONVERSATION INTENT CLASSIFIER EVALUATION REPORT
+======================================================================
+
+Model: TF-IDF + Logistic Regression
+Task: 9-class conversation intent classification
+Languages: English, Hindi, Hinglish
+
+INTENTS:
+  1. greeting
+  2. interested
+  3. not_interested
+  4. callback
+  5. pricing_question
+  6. product_question
+  7. human_escalation
+  8. wrong_number
+  9. unknown
+
+======================================================================
+TEST SET METRICS
+======================================================================
+
+Accuracy:    0.9297
+Macro F1:    0.9213
+Weighted F1: 0.9267
+
+CLASSIFICATION REPORT:
+                  precision    recall  f1-score   support
+
+        callback       1.00      0.93      0.96        14
+        greeting       0.95      1.00      0.98        20
+human_escalation       1.00      1.00      1.00         9
+      interested       1.00      0.84      0.91        19
+  not_interested       0.95      1.00      0.97        19
+pricing_question       0.86      1.00      0.92        18
+product_question       0.78      0.58      0.67        12
+         unknown       0.78      1.00      0.88         7
+    wrong_number       1.00      1.00      1.00        10
+
+        accuracy                           0.93       128
+       macro avg       0.92      0.93      0.92       128
+    weighted avg       0.93      0.93      0.93       128
+
+
+CONFIDENCE STATISTICS:
+  Mean: 0.4308
+  Std: 0.1378
+  Min: 0.1867
+  Max: 0.8622
